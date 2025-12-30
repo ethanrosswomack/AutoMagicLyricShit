@@ -1,0 +1,2206 @@
+{
+  "generated_at": "2025-12-24T23:20:12.088584Z",
+  "counts": {
+    "content": 303,
+    "media": 0,
+    "catalogs": 18
+  },
+  "content": [
+    {
+      "path": "content/articles/front-matter.md",
+      "release": "front-matter.md",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338380046549
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/01_singles/01_will_you_listen.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338380390808
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/01_singles/01_will_you_listen.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338380466993
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/01_singles/02_psyops.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338380466993
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/01_singles/02_psyops.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338380466993
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/01_singles/03_incantations.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338380466993
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/01_singles/03_incantations.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338380466993
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/01_singles/04_mind_kontrol.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338380466993
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/01_singles/04_mind_kontrol.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338380466993
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/01_singles/05_return_of_kings.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338380466993
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/01_singles/05_return_of_kings.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338380466993
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/01_singles/06_politicians.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338380466993
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/01_singles/06_politicians.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338380466993
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/01_singles/07_the_vow.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338380466993
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/01_singles/07_the_vow.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338380466993
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/01_swordfish.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338381089699
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/01_swordfish.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338381171491
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/02_full_disclosure_lyrics-compilation.html",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338381171491
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/02_mic_check.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338381171491
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/02_mic_check.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338381171491
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/03_shakur.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338381171491
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/03_shakur.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338381171491
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/04_last_one_left.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338381171491
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/04_last_one_left.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338381171491
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/05_full_disclosure.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338381171491
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/05_full_disclosure.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338381171491
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/06_lifted.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338381171491
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/06_lifted.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338381171491
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/07_fuck_society.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338381171491
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/07_fuck_society.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338381171491
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/08_ashes.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338381751915
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/08_ashes.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338381751915
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/09_haunted.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338381751915
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/09_haunted.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338381751915
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/10_monumental.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338381751915
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/10_monumental.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338381751915
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/11_trafficked.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338381751915
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/11_trafficked.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338381751915
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/11_trafficked_web.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338381751915
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/12_hocus_pocus.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338381751915
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/12_hocus_pocus.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338381751915
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/13_syntax.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338381751915
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/13_syntax.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338381751915
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/14_stay_real.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338381751915
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/14_stay_real.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338381751915
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/15_the_story_of_our_former_glory.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338381751915
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/15_the_story_of_our_former_glory.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338381751915
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/everlightscriticalsynopsis.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338382751914
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/01_full_disclosure/fulldisclosure-arsenal.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338382751914
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/01_warning_shots.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338382751914
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/01_warning_shots.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338383383694
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/02_behold_a_pale_horse.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338383383694
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/02_behold_a_pale_horse.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338383383694
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/03_kamikaze.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338383383694
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/03_kamikaze.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338383383694
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/04_whistleblower.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338383383694
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/04_whistleblower.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338383383694
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/05_superstitions.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338383383694
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/05_superstitions.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338383383694
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/06_scripture.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338383383694
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/06_scripture.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338383383694
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/07_menace_to_society.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338383383694
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/07_menace_to_society.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338383383694
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/08_semi-automatic.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338383383694
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/08_semi-automatic.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338383751913
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/09_reverse_this_curse.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338383751913
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/09_reverse_this_curse.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338383751913
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/10_kt.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338383751913
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/10_kt.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338383751913
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/11_the_story_celebrated_throughout_time.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338383751913
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/11_the_story_celebrated_throughout_time.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338383751913
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/baph-lma-baphlyrics-compilation.html",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338384751912
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/beholdapalehorse-arsenal.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338384751912
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/everlightsinitialthoughts.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338384751912
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/everlightsinitialthoughts.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338384751912
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/everlightsrite.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338384751912
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/02_behold_a_pale_horse/everlightsrite.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338384751912
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/01_soft_disclosure.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338384751912
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/01_soft_disclosure.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338385955159
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/02_abreactions.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338385955159
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/02_abreactions.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338385955159
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/03_eyes_wide_open.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338385955159
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/03_eyes_wide_open.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338385955159
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/04_delta_squad.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338385955159
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/04_delta_squad.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338385955159
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/05_implants.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338385955159
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/05_implants.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338385955159
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/06_illuminati.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338385955159
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/06_illuminati.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338385955159
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/07_fema.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338385955159
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/07_fema.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338385955159
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/08_the_antidote.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338385955159
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/08_the_antidote.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338385955159
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/09_avalanche.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338385955159
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/09_avalanche.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338385955159
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/10_artificial_intelligence.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338386751910
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/10_artificial_intelligence.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338386751910
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/11_legion.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338386751910
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/11_legion.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338386751910
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/12_when_my_elites_surround.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338386751910
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/12_when_my_elites_surround.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338386751910
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/13_reincarnated_2_resist.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338386751910
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/13_reincarnated_2_resist.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338386751910
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/everlightsrite-themixtapesessions.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338386751910
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/everlightsrite-themixtapesessions.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338386751910
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/milabs-arsenal.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338386751910
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/03_milabs/milabs-lyric-compilation.html",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338387751910
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/everlightsrite-themixtapesessions.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338387751910
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/full-disclosure.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338387751910
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/fulldisclosure-critical.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338387751910
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/hawk-eye-the-rapper-behold-a-pale-horse-inspire.md",
+      "release": "releases",
+      "title": ">-",
+      "type": "lyric",
+      "checksum": 1766618338387751910
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/hawk-eye-the-rapper-full-disclosure-a-tribute-t.md",
+      "release": "releases",
+      "title": ">-",
+      "type": "lyric",
+      "checksum": 1766618338387751910
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/hawk-eye-the-rapper-milabs-honoring-dr-karla-t.md",
+      "release": "releases",
+      "title": "'Hawk Eye The Rapper \u2013 Milabs: Honoring Dr. Karla Turner''s Courageous Research'",
+      "type": "lyric",
+      "checksum": 1766618338387751910
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/mixtape-sessions-archive-full-vault.html",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338389751908
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/mixtape-sessions-archive.html",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338390751907
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/mixtape-sessions-archive.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338390751907
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/mixtapesessions-arsenal.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338390751907
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/readme.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338390751907
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/02_mixtape_sessions/unmasking-reality-hawk-eye-the-rapper-s-mixtape.md",
+      "release": "releases",
+      "title": ">-",
+      "type": "lyric",
+      "checksum": 1766618338390751907
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/04_malicious/00-malicious-arsenal.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338391878767
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/04_malicious/01_malicious.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338391940231
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/04_malicious/01_malicious.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338391940231
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/04_malicious/02_gang_shit.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338391940231
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/04_malicious/02_gang_shit.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338391940231
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/04_malicious/03_the_motherfucking_problem.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338391940231
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/04_malicious/03_the_motherfucking_problem.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338391940231
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/04_malicious/04_im_him.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338391940231
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/04_malicious/04_im_him.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338391940231
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/04_malicious/malicious-lyric-compilation.html",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338391940231
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/00-shadow-banned-arsenal.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338391940231
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/001psychwar.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/01_psychological_warfare.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/01_psychological_warfare.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/02_down_the_rabbit_hole.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/02_down_the_rabbit_hole.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/03_domestic_terrorist.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/03_domestic_terrorist.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/04_relentless.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/04_relentless.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/05_never_heard_of_me.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/05_never_heard_of_me.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/06_spiteful_poetry.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/06_spiteful_poetry.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/07_devils_in_the_details.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/07_the_devils_in_the_details.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/08_the_game.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/08_the_game.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/09_the_shadow_is_rising.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/09_the_shadow_is_rising.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/10_when_shit_gets_real.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/10_when_shit_gets_real.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/11_synthesis.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/11_synthesis.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/12_invokation.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/12_invokation.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/13_krystal_klear.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/13_krystal_klear.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338392864338
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/05_shadow_banned/shadow-banned-lyric-compilation.html",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338393751904
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/03_phase2/phase2-arsenal.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338393751904
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/04_reckoning/sun-tzu.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338393751904
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/04_reckoning/sunbook.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338394987004
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection/behold-a-pale-horse.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338394987004
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection/full-disclosure.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395152728
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection/malicious-ep.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395152728
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection/milabs.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395152728
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection/shadow-banned.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395152728
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection/singles-arc.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395152728
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection_Archive/behold-a-pale-horse.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395152728
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection_Archive/full-disclosure.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395419200
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection_Archive/malicious-ep.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395419200
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection_Archive/milabs.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395419200
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection_Archive/phase-ii-hypothesis.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395419200
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection_Archive/singles.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395419200
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection_Archive/the-mixtape-sessions.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395419200
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection_Interlinked/baph.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395419200
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection_Interlinked/full-disclosure.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395580148
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection_Interlinked/malicious.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395580148
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection_Interlinked/milabs.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395580148
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection_Interlinked/phase-ii.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395580148
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection_Interlinked/readme.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395580148
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/EverLights_Rite_Dissection_Interlinked/singles.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395580148
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/HawkEye_EverLight_Catalog_Commentary/00_Intro/readme.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/HawkEye_EverLight_Catalog_Commentary/01_Full_Disclosure/everlights-rite.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/HawkEye_EverLight_Catalog_Commentary/02_MILABS/everlights-rite.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/HawkEye_EverLight_Catalog_Commentary/03_Malicious_EP/everlights-rite.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/HawkEye_EverLight_Catalog_Commentary/04_Singles/everlights-rite.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/HawkEye_EverLight_Catalog_Commentary/05_The_Vow_EP/everlights-rite.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/HawkEye_EverLight_Catalog_Commentary/Z_PHAS2_Hypothesis/phase-2-foreshadowing.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/collaborations.html",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/content_calendar.html",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/hawk-s-nest.html",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/hawkeyetherapper-voiceofageneration.md",
+      "release": "releases",
+      "title": ">-",
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/hawksnest.html",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/lyrics_writing.html",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/main-arsenal-index.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/master-index.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/music_production.html",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/readme.md",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/seo_strategy.html",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/site_navigation.html",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/streaming_schedule.html",
+      "release": "releases",
+      "title": null,
+      "type": "lyric",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/lyrics/releases/HAWK-ARS-00/the-archive.ipynb",
+      "release": "releases",
+      "title": null,
+      "type": "notebook",
+      "checksum": 1766618338395766424
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/01_Rap_Notebook/Shadow_Banned_Rap_Notebook.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Shadow Banned Rap Notebook",
+      "type": "lyric",
+      "checksum": 1766618338397165533
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/02_Aether_Business_Codex/Aether_Administrative_Codex.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Aether Administrative Codex",
+      "type": "lyric",
+      "checksum": 1766618338397165533
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Album-Inspired Collections/Album-Inspired Collections.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Album-Inspired Collections",
+      "type": "lyric",
+      "checksum": 1766618338397371841
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Album-Inspired Collections/Behold A Pale Horse Collection/Behold A Pale Horse Collection.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Behold A Pale Horse Collection",
+      "type": "lyric",
+      "checksum": 1766618338397435088
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Album-Inspired Collections/Behold A Pale Horse Collection/Pale Rider Snapback.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Pale Rider Snapback",
+      "type": "lyric",
+      "checksum": 1766618338397497286
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Album-Inspired Collections/Behold A Pale Horse Collection/Prophecy Long Sleeve Tee.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Prophecy Long Sleeve Tee",
+      "type": "lyric",
+      "checksum": 1766618338397497286
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Album-Inspired Collections/Full Disclosure Collection/Disclosure Hoodie.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Disclosure Hoodie",
+      "type": "lyric",
+      "checksum": 1766618338397497286
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Album-Inspired Collections/Full Disclosure Collection/Full Disclosure Collection.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Full Disclosure Collection",
+      "type": "lyric",
+      "checksum": 1766618338397583730
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Album-Inspired Collections/Full Disclosure Collection/Truth Seeker Graphic Tee.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Truth Seeker Graphic Tee",
+      "type": "lyric",
+      "checksum": 1766618338397583730
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Album-Inspired Collections/Milabs Merchandise/Abductee Glow-in-the-Dark Tee.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Abductee Glow-In-The-Dark Tee",
+      "type": "lyric",
+      "checksum": 1766618338397583730
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Album-Inspired Collections/Milabs Merchandise/Milabs Merchandise.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Milabs Merchandise",
+      "type": "lyric",
+      "checksum": 1766618338397695148
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Album-Inspired Collections/Milabs Merchandise/Mind Control Beanie.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Mind Control Beanie",
+      "type": "lyric",
+      "checksum": 1766618338397695148
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Album-Inspired Collections/Shadow Banned Apparel/Glitch in the System Tee.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Glitch In The System Tee",
+      "type": "lyric",
+      "checksum": 1766618338397695148
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Album-Inspired Collections/Shadow Banned Apparel/Shadow Banned Apparel.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Shadow Banned Apparel",
+      "type": "lyric",
+      "checksum": 1766618338397771438
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Album-Inspired Collections/Shadow Banned Apparel/Unsilenced Face Mask.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Unsilenced Face Mask",
+      "type": "lyric",
+      "checksum": 1766618338397771438
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Amazon_Integration_and_Listing_Strategy/Marketing_and_Promotion/Marketing_and_Promotion.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Marketing And Promotion",
+      "type": "lyric",
+      "checksum": 1766618338397822450
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Amazon_Integration_and_Listing_Strategy/Pricing_and_Profit_Margins/Pricing_and_Profit_Margins.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Pricing And Profit Margins",
+      "type": "lyric",
+      "checksum": 1766618338397822450
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Amazon_Integration_and_Listing_Strategy/Print_on_Demand_Setup/Print_on_Demand_Setup.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Print On Demand Setup",
+      "type": "lyric",
+      "checksum": 1766618338397822450
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Amazon_Integration_and_Listing_Strategy/SEO_and_Keyword_Strategy/SEO_and_Keyword_Strategy.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Seo And Keyword Strategy",
+      "type": "lyric",
+      "checksum": 1766618338397822450
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Best Sellers/Best Sellers.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Best Sellers",
+      "type": "lyric",
+      "checksum": 1766618338397822450
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Best Sellers/Hawk Eye View Snapback.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Hawk Eye View Snapback",
+      "type": "lyric",
+      "checksum": 1766618338397995499
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Best Sellers/Lyrical Precision Hoodie.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Lyrical Precision Hoodie",
+      "type": "lyric",
+      "checksum": 1766618338397995499
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Best Sellers/Sharp Vision Graphic Tee.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Sharp Vision Graphic Tee",
+      "type": "lyric",
+      "checksum": 1766618338397995499
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Config/Config_Script.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Config Script",
+      "type": "lyric",
+      "checksum": 1766618338397995499
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Config/HawkEye_Merchandise_Store_Planning.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Hawkeye Merchandise Store Planning",
+      "type": "lyric",
+      "checksum": 1766618338398144070
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Config/HawkEye_Original_Merch.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Hawkeye Original Merch",
+      "type": "lyric",
+      "checksum": 1766618338398144070
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Config_Script.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Config Script",
+      "type": "lyric",
+      "checksum": 1766618338398144070
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Custom Merch Creator/Choose Base Item.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Choose Base Item",
+      "type": "lyric",
+      "checksum": 1766618338398144070
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Hawk_Merch.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Hawk Merch",
+      "type": "lyric",
+      "checksum": 1766618338398144070
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Limited Edition Drops/Conscious Threads Eco-Friendly Line/Conscious Threads Eco-Friendly Line.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Conscious Threads Eco-Friendly Line",
+      "type": "lyric",
+      "checksum": 1766618338398405402
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Limited Edition Drops/Limited Edition Drops.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Limited Edition Drops",
+      "type": "lyric",
+      "checksum": 1766618338398405402
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Limited Edition Drops/Lyrical Legacy Vintage Collection/Lyrical Legacy Vintage Collection.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Lyrical Legacy Vintage Collection",
+      "type": "lyric",
+      "checksum": 1766618338398405402
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Limited Edition Drops/Rhyme and Reason Collaboration Series/Rhyme and Reason Collaboration Series.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Rhyme And Reason Collaboration Series",
+      "type": "lyric",
+      "checksum": 1766618338398405402
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Limited Edition Drops/Vigilant Eyes Tour Collection/Vigilant Eyes Tour Collection.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Vigilant Eyes Tour Collection",
+      "type": "lyric",
+      "checksum": 1766618338398405402
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Marketing_Strategy/Email_Marketing/Email_Marketing.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Email Marketing",
+      "type": "lyric",
+      "checksum": 1766618338398564895
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Marketing_Strategy/Influencer_Collaborations/Influencer_Collaborations.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Influencer Collaborations",
+      "type": "lyric",
+      "checksum": 1766618338398564895
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Marketing_Strategy/Paid_Ads/Paid_Ads.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Paid Ads",
+      "type": "lyric",
+      "checksum": 1766618338398564895
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Marketing_Strategy/Social_Media_Campaigns/Social_Media_Campaigns.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Social Media Campaigns",
+      "type": "lyric",
+      "checksum": 1766618338398564895
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Merchandise_Categories/Album-Inspired_Collections/Album-Inspired_Collections.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Album-Inspired Collections",
+      "type": "lyric",
+      "checksum": 1766618338398913004
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Merchandise_Categories/Best_Sellers/Best_Sellers.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Best Sellers",
+      "type": "lyric",
+      "checksum": 1766618338398913004
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Merchandise_Categories/Custom_Merch_Creator/Custom_Merch_Creator.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Custom Merch Creator",
+      "type": "lyric",
+      "checksum": 1766618338398913004
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Merchandise_Categories/Limited_Edition_Drops/Limited_Edition_Drops.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Limited Edition Drops",
+      "type": "lyric",
+      "checksum": 1766618338398913004
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Original_Hawk.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Original Hawk",
+      "type": "lyric",
+      "checksum": 1766618338398913004
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Product_Concepts/Accessories/Accessories.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Accessories",
+      "type": "lyric",
+      "checksum": 1766618338399177842
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Product_Concepts/Hats/Hats.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Hats",
+      "type": "lyric",
+      "checksum": 1766618338399177842
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Product_Concepts/Hoodies/Hoodies.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Hoodies",
+      "type": "lyric",
+      "checksum": 1766618338399177842
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Product_Concepts/Posters/Posters.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Posters",
+      "type": "lyric",
+      "checksum": 1766618338399177842
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Product_Concepts/T-Shirts/T-Shirts.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "T-Shirts",
+      "type": "lyric",
+      "checksum": 1766618338399177842
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Website_Layout_and_Pages/Cart_and_Checkout/Cart_and_Checkout.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Cart And Checkout",
+      "type": "lyric",
+      "checksum": 1766618338399549229
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Website_Layout_and_Pages/Category_Pages/Category_Pages.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Category Pages",
+      "type": "lyric",
+      "checksum": 1766618338399549229
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Website_Layout_and_Pages/Home_Page/Home_Page.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Home Page",
+      "type": "lyric",
+      "checksum": 1766618338399549229
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Hawk_Eye_Store/Website_Layout_and_Pages/Product_Detail_Pages/Product_Detail_Pages.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Product Detail Pages",
+      "type": "lyric",
+      "checksum": 1766618338399549229
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Amazon_Integration_and_Listing_Strategy/Marketing_and_Promotion/Marketing_and_Promotion.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Marketing And Promotion",
+      "type": "lyric",
+      "checksum": 1766618338399748202
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Amazon_Integration_and_Listing_Strategy/Pricing_and_Profit_Margins/Pricing_and_Profit_Margins.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Pricing And Profit Margins",
+      "type": "lyric",
+      "checksum": 1766618338399748202
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Amazon_Integration_and_Listing_Strategy/Print_on_Demand_Setup/Print_on_Demand_Setup.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Print On Demand Setup",
+      "type": "lyric",
+      "checksum": 1766618338399748202
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Amazon_Integration_and_Listing_Strategy/SEO_and_Keyword_Strategy/SEO_and_Keyword_Strategy.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Seo And Keyword Strategy",
+      "type": "lyric",
+      "checksum": 1766618338399748202
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Config_Script.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Config Script",
+      "type": "lyric",
+      "checksum": 1766618338399748202
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Hawk_Merch.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Hawk Merch",
+      "type": "lyric",
+      "checksum": 1766618338399748202
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Marketing_Strategy/Email_Marketing/Email_Marketing.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Email Marketing",
+      "type": "lyric",
+      "checksum": 1766618338400028465
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Marketing_Strategy/Influencer_Collaborations/Influencer_Collaborations.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Influencer Collaborations",
+      "type": "lyric",
+      "checksum": 1766618338400028465
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Marketing_Strategy/Paid_Ads/Paid_Ads.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Paid Ads",
+      "type": "lyric",
+      "checksum": 1766618338400028465
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Marketing_Strategy/Social_Media_Campaigns/Social_Media_Campaigns.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Social Media Campaigns",
+      "type": "lyric",
+      "checksum": 1766618338400028465
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Album-Inspired Collections/Album-Inspired Collections.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Album-Inspired Collections",
+      "type": "lyric",
+      "checksum": 1766618338400462043
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Album-Inspired Collections/Behold A Pale Horse Collection/Pale Rider Snapback.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Pale Rider Snapback",
+      "type": "lyric",
+      "checksum": 1766618338400513736
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Album-Inspired Collections/Behold A Pale Horse Collection/Prophecy Long Sleeve Tee.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Prophecy Long Sleeve Tee",
+      "type": "lyric",
+      "checksum": 1766618338400579913
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Album-Inspired Collections/Full Disclosure Collection/Disclosure Hoodie.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Disclosure Hoodie",
+      "type": "lyric",
+      "checksum": 1766618338400579913
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Album-Inspired Collections/Full Disclosure Collection/Full Disclosure Collection.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Full Disclosure Collection",
+      "type": "lyric",
+      "checksum": 1766618338400647728
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Album-Inspired Collections/Full Disclosure Collection/Truth Seeker Graphic Tee.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Truth Seeker Graphic Tee",
+      "type": "lyric",
+      "checksum": 1766618338400647728
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Album-Inspired Collections/Milabs Merchandise/Abductee Glow-in-the-Dark Tee.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Abductee Glow-In-The-Dark Tee",
+      "type": "lyric",
+      "checksum": 1766618338400647728
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Album-Inspired Collections/Milabs Merchandise/Milabs Merchandise.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Milabs Merchandise",
+      "type": "lyric",
+      "checksum": 1766618338400739365
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Album-Inspired Collections/Milabs Merchandise/Mind Control Beanie.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Mind Control Beanie",
+      "type": "lyric",
+      "checksum": 1766618338400739365
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Album-Inspired Collections/Shadow Banned Apparel/Glitch in the System Tee.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Glitch In The System Tee",
+      "type": "lyric",
+      "checksum": 1766618338400739365
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Album-Inspired Collections/Shadow Banned Apparel/Shadow Banned Apparel.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Shadow Banned Apparel",
+      "type": "lyric",
+      "checksum": 1766618338400816957
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Album-Inspired Collections/Shadow Banned Apparel/Unsilenced Face Mask.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Unsilenced Face Mask",
+      "type": "lyric",
+      "checksum": 1766618338400816957
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Album-Inspired_Collections/Album-Inspired_Collections.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Album-Inspired Collections",
+      "type": "lyric",
+      "checksum": 1766618338400816957
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Best Sellers/Best Sellers.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Best Sellers",
+      "type": "lyric",
+      "checksum": 1766618338400816957
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Best Sellers/Hawk Eye View Snapback.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Hawk Eye View Snapback",
+      "type": "lyric",
+      "checksum": 1766618338400911047
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Best Sellers/Lyrical Precision Hoodie.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Lyrical Precision Hoodie",
+      "type": "lyric",
+      "checksum": 1766618338400911047
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Best Sellers/Sharp Vision Graphic Tee.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Sharp Vision Graphic Tee",
+      "type": "lyric",
+      "checksum": 1766618338400911047
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Best_Sellers/Best_Sellers.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Best Sellers",
+      "type": "lyric",
+      "checksum": 1766618338400911047
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Custom Merch Creator/Add Lyrics/Album Art.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Album Art",
+      "type": "lyric",
+      "checksum": 1766618338400997623
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Custom Merch Creator/Choose Base Item.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Choose Base Item",
+      "type": "lyric",
+      "checksum": 1766618338400997623
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Custom Merch Creator/Custom Merch Creator.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Custom Merch Creator",
+      "type": "lyric",
+      "checksum": 1766618338400997623
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Custom Merch Creator/Customize Design.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Customize Design",
+      "type": "lyric",
+      "checksum": 1766618338400997623
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Custom_Merch_Creator/Custom_Merch_Creator.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Custom Merch Creator",
+      "type": "lyric",
+      "checksum": 1766618338400997623
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Limited Edition Drops/Conscious Threads Eco-Friendly Line/Conscious Threads Eco-Friendly Line.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Conscious Threads Eco-Friendly Line",
+      "type": "lyric",
+      "checksum": 1766618338401135281
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Limited Edition Drops/Limited Edition Drops.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Limited Edition Drops",
+      "type": "lyric",
+      "checksum": 1766618338401135281
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Limited Edition Drops/Lyrical Legacy Vintage Collection/Lyrical Legacy Vintage Collection.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Lyrical Legacy Vintage Collection",
+      "type": "lyric",
+      "checksum": 1766618338401135281
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Limited Edition Drops/Rhyme and Reason Collaboration Series/Rhyme and Reason Collaboration Series.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Rhyme And Reason Collaboration Series",
+      "type": "lyric",
+      "checksum": 1766618338401135281
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Limited Edition Drops/Vigilant Eyes Tour Collection/Vigilant Eyes Tour Collection.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Vigilant Eyes Tour Collection",
+      "type": "lyric",
+      "checksum": 1766618338401135281
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Merchandise_Categories/Limited_Edition_Drops/Limited_Edition_Drops.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Limited Edition Drops",
+      "type": "lyric",
+      "checksum": 1766618338401135281
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Original_Hawk.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Original Hawk",
+      "type": "lyric",
+      "checksum": 1766618338401135281
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Product_Concepts/Accessories/Accessories.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Accessories",
+      "type": "lyric",
+      "checksum": 1766618338401496765
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Product_Concepts/Hats/Hats.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Hats",
+      "type": "lyric",
+      "checksum": 1766618338401496765
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Product_Concepts/Hoodies/Hoodies.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Hoodies",
+      "type": "lyric",
+      "checksum": 1766618338401496765
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Product_Concepts/Posters/Posters.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Posters",
+      "type": "lyric",
+      "checksum": 1766618338401496765
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Product_Concepts/T-Shirts/T-Shirts.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "T-Shirts",
+      "type": "lyric",
+      "checksum": 1766618338401496765
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Website_Layout_and_Pages/Cart_and_Checkout/Cart_and_Checkout.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Cart And Checkout",
+      "type": "lyric",
+      "checksum": 1766618338401794681
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Website_Layout_and_Pages/Category_Pages/Category_Pages.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Category Pages",
+      "type": "lyric",
+      "checksum": 1766618338401794681
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Website_Layout_and_Pages/Home_Page/Home_Page.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Home Page",
+      "type": "lyric",
+      "checksum": 1766618338401794681
+    },
+    {
+      "path": "content/notebooks/Hawk_Eye_Dev_Notebooks/Rap_Merch/Website_Layout_and_Pages/Product_Detail_Pages/Product_Detail_Pages.md",
+      "release": "Hawk_Eye_Dev_Notebooks",
+      "title": "Product Detail Pages",
+      "type": "lyric",
+      "checksum": 1766618338401794681
+    }
+  ],
+  "media": [],
+  "catalogs": [
+    {
+      "path": "data/catalogs/Combined_Catalog_Overview.csv",
+      "size": 76191
+    },
+    {
+      "path": "data/catalogs/HAWK-ARS-00/ARS-00.csv",
+      "size": 3461
+    },
+    {
+      "path": "data/catalogs/HAWK-ARS-00/HAWK_ARS_00_FULL_FileMap.csv",
+      "size": 29678
+    },
+    {
+      "path": "data/catalogs/HAWK-ARS-00/MEDIA.csv",
+      "size": 3430
+    },
+    {
+      "path": "data/catalogs/HAWK-ARS-00/Updated_Unified_Reincarnated_Store_Catalog.csv",
+      "size": 64959
+    },
+    {
+      "path": "data/catalogs/HAWK-ARS-00/arsenal_catalog.csv",
+      "size": 1714
+    },
+    {
+      "path": "data/catalogs/HAWK-ARS-00/catalogs/hawk_ars_unified_catalog.csv",
+      "size": 31979
+    },
+    {
+      "path": "data/catalogs/HAWK-ARS-00/catalogs/hawk_ars_unified_catalog.json",
+      "size": 102758
+    },
+    {
+      "path": "data/catalogs/HAWK-ARS-00/filemap/HAWK_ARS_00_FULL_FileMap_Crosslinked_FINAL.csv",
+      "size": 29678
+    },
+    {
+      "path": "data/catalogs/HawkEye_Music.csv",
+      "size": 25445
+    },
+    {
+      "path": "data/catalogs/Reincarnated_Store_Manual.csv",
+      "size": 26830
+    },
+    {
+      "path": "data/catalogs/Unified_Reincarnated_Store_Catalog.csv",
+      "size": 56351
+    },
+    {
+      "path": "data/catalogs/Unified_Reincarnated_Store_Catalog_UPDATED.csv",
+      "size": 64959
+    },
+    {
+      "path": "data/catalogs/fb_instagram_products.csv",
+      "size": 22678
+    },
+    {
+      "path": "data/catalogs/manifest.json",
+      "size": 54606
+    },
+    {
+      "path": "data/catalogs/printful_products.csv",
+      "size": 16778
+    },
+    {
+      "path": "data/catalogs/stripe_products.csv",
+      "size": 19401
+    },
+    {
+      "path": "data/catalogs/tiktokshop_products.csv",
+      "size": 19619
+    }
+  ]
+}
